@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon CV - Curriculum Vitae</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- En-tête avec photo et informations principales -->
+    <header class="header">
+        <div class="container">
+            <div class="profile-section">
+                <div class="profile-image">
+                    <img src="./image/IMG_20260128_151141.jpg" alt="Photo de profil" id="profileImg">
+                </div>
+                <div class="profile-info">
+                    <h1 class="name" contenteditable="true">WASSI KAMBLI Cleophas</h1>
+                    <h2 class="title" contenteditable="true">Développeur Web Full Stack</h2>
+                    <p class="bio" contenteditable="true">Passionné par le développement web et les nouvelles technologies. Toujours à la recherche de nouveaux défis et d'opportunités d'apprentissage.</p>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span contenteditable="true">Cleophaskambli@gmai.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span contenteditable="true">+243 991 312 485</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span contenteditable="true">Goma, RDC</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <span contenteditable="true">www.isig.ac.cd</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#education">Formation</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#languages">Langues</a></li>
+                <li><button id="printBtn" class="print-btn"><i class="fas fa-print"></i> Imprimer</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Section Expérience -->
+            <section id="experience" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-briefcase"></i>
+                    Expérience Professionnelle
+                </h2>
+                <div class="timeline">
+                    <div class="timeline-item" data-editable>
+                        <div class="timeline-date" contenteditable="true">2022 - Présent</div>
+                        <div class="timeline-content">
+                            <h3 contenteditable="true">Développeur Web Senior</h3>
+                            <h4 contenteditable="true">Entreprise XYZ - Goma</h4>
+                            <ul>
+                                <li contenteditable="true">Développement d'applications web avec React et Node.js</li>
+                                <li contenteditable="true">Gestion d'une équipe de 5 développeurs</li>
+                                <li contenteditable="true">Mise en place de bonnes pratiques de développement</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item" data-editable>
+                        <div class="timeline-date" contenteditable="true">2020 - 2022</div>
+                        <div class="timeline-content">
+                            <h3 contenteditable="true">Développeur Web Junior</h3>
+                            <h4 contenteditable="true">Startup ABC - Kinshasa</h4>
+                            <ul>
+                                <li contenteditable="true">Création de sites web responsive</li>
+                                <li contenteditable="true">Intégration d'APIs REST</li>
+                                <li contenteditable="true">Maintenance et optimisation de bases de données</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <button class="add-btn" onclick="addExperience()">
+                    <i class="fas fa-plus"></i> Ajouter une expérience
+                </button>
+            </section>
+
+            <!-- Section Formation -->
+            <section id="education" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-graduation-cap"></i>
+                    Formation
+                </h2>
+                <div class="timeline">
+                    <div class="timeline-item" data-editable>
+                        <div class="timeline-date" contenteditable="true">2018 - 2020</div>
+                        <div class="timeline-content">
+                            <h3 contenteditable="true">master en Informatique</h3>
+                            <h4 contenteditable="true">Université de Kigali</h4>
+                            <p contenteditable="true">Spécialisation en développement web et bases de données</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item" data-editable>
+                        <div class="timeline-date" contenteditable="true">2015 - 2018</div>
+                        <div class="timeline-content">
+                            <h3 contenteditable="true">Licence en Informatique</h3>
+                            <h4 contenteditable="true">Université de Goma</h4>
+                            <p contenteditable="true">Formation générale en informatique et programmation</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="add-btn" onclick="addEducation()">
+                    <i class="fas fa-plus"></i> Ajouter une formation
+                </button>
+            </section>
+
+            <!-- Section Compétences -->
+            <section id="skills" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-code"></i>
+                    Compétences Techniques
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skill-item">
+                            <span>HTML/CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <div class="skill-item">
+                            <span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>PHP</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Base de données</h3>
+                        <div class="skill-item">
+                            <span>MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>PostgreSQL</span>
+                           <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- <div class="skill-category">
+                        <h3>Outils</h3>
+                        <div class="skill-item">
+                            <span>Git</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>VS Code</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>-->
+                </div>
+            </section>
+
+            <!-- Section Projets -->
+            <section id="projects" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-folder-open"></i>
+                    Projets Réalisés
+                </h2>
+                <div class="projects-grid">
+                    <div class="project-card" data-editable>
+                        <h3 contenteditable="true">Site E-commerce</h3>
+                        <p contenteditable="true">Développement d'une plateforme e-commerce complète avec panier, paiement en ligne et gestion des stocks.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-editable>
+                        <h3 contenteditable="true">Application de Gestion</h3>
+                        <p contenteditable="true">Système de gestion pour une entreprise avec tableau de bord, rapports et gestion des utilisateurs.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-editable>
+                        <h3 contenteditable="true">Portfolio Personnel</h3>
+                        <p contenteditable="true">Site portfolio moderne et responsive avec animations et effets visuels.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">GSAP</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="add-btn" onclick="addProject()">
+                    <i class="fas fa-plus"></i> Ajouter un projet
+                </button>
+            </section>
+
+            <!-- Section Langues -->
+            <section id="languages" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-language"></i>
+                    Langues
+                </h2>
+                <div class="languages-grid">
+                    <div class="language-item">
+                        <h3>Français</h3>
+                        <div class="language-level">
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                        </div>
+                        <p>Langue Professionnelle</p>
+                    </div>
+                    
+                    <div class="language-item">
+                        <h3>Anglais</h3>
+                        <div class="language-level">
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="far fa-circle"></i>
+                        </div>
+                        <p>Courant</p>
+                    </div>
+                    
+                    <div class="language-item">
+                        <h3>Lingala</h3>
+                        <div class="language-level">
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="fas fa-circle"></i>
+                            <i class="far fa-circle"></i>
+                            <i class="far fa-circle"></i>
+                        </div>
+                        <p>Intermédiaire</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+            <p>&copy; 2020 CV - Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
